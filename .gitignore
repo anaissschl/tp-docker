@@ -1,0 +1,17 @@
+# Variables d'environnement
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Sauvegardes des volumes Docker
+*.tgz
+*.tar.gz
+*.tar
+
+# Configuration locale
+.vscode/
